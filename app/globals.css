@@ -1,0 +1,53 @@
+@import "tailwindcss";
+
+@theme inline {
+  --font-sans: var(--font-inter), ui-sans-serif, system-ui, sans-serif;
+  --font-mono: var(--font-jetbrains-mono), ui-monospace, SFMono-Regular, monospace;
+
+  --color-parchment: #FAF8F5;
+  --color-parchmentDark: #F2EDE4;
+  --color-navy-800: #1E293B;
+  --color-navy-900: #0F172A;
+  --color-navy-950: #090D16;
+  --color-emerald-600: #059669;
+  --color-emerald-700: #047857;
+  --color-amber-500: #F59E0B;
+  --color-amber-600: #D97706;
+}
+
+body {
+  background-color: #FAF8F5;
+  color: #0F172A;
+}
+
+.paper-texture {
+  background-color: #FAF8F5;
+  background-image: radial-gradient(rgba(15, 23, 42, 0.04) 1px, transparent 0);
+  background-size: 20px 20px;
+}
+
+.ink-border {
+  border: 2px solid #0F172A;
+  box-shadow: 4px 4px 0px #0F172A;
+  transition: transform 0.18s ease, box-shadow 0.18s ease;
+}
+
+.ink-border:hover {
+  transform: translate(-1px, -1px);
+  box-shadow: 6px 6px 0px #0F172A;
+}
+
+.ink-border-sm {
+  border: 1.5px solid #0F172A;
+  box-shadow: 2.5px 2.5px 0px #0F172A;
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+
+.ink-border-sm:hover {
+  transform: translate(-1px, -1px);
+  box-shadow: 4px 4px 0px #0F172A;
+}
+
+.chart-bar {
+  transition: height 0.6s cubic-bezier(0.22, 1, 0.36, 1), background-color 0.3s ease;
+}
